@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208541830215",
+    "project_id": "foco-dia-m2",
+    "storage_bucket": "foco-dia-m2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208541830215:android:950c129fa9fe8024143562",
+        "android_client_info": {
+          "package_name": "com.example.foco_dia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeccIbJgmbkEZ39WYg0sZR1bxYoE0MdjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
